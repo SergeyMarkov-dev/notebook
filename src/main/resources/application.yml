@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: notebook
+  config:
+    import: "optional:configserver:http://localhost:8888"
+
+eureka:
+  instance:
+    hostname: localhost
+    prefer-ip-address: false
+
+logging:
+  level:
+    org.springframework.web: DEBUG
+    org.springframework.web.filter.CorsFilter: TRACE
+    org.hibernate.SQL: DEBUG
